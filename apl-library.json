@@ -1,0 +1,20 @@
+{
+  "name": "easyreflectometry",
+  "package": "easyreflectometry",
+  "version": "1.0.0",
+  "title": "مكتبة easyreflectometry — مكتبة easyreflectometry للغة APL للغة APL",
+  "description": "مكتبة easyreflectometry للغة APL. كلمات عربية للغة APL تلف حزمة easyreflectometry.",
+  "entry": "easyreflectometry_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "easyreflectometry"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "easyreflectometry"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-easyreflectometry"
+}
