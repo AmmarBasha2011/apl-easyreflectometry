@@ -3,7 +3,7 @@
  "package": "easyreflectometry",
  "version": "1.0.0",
  "title": "مكتبة easyreflectometry للغة APL",
- "description": "مكتبة easyreflectometry للغة APL. كلمات عربية للغة APL تلف حزمة easyreflectometry.",
+ "description": "تحليل بيانات الانعكاسية بأسماء عربية: رسوم التتبّع والتوزيعات البايزية.",
  "entry": "easyreflectometry_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
