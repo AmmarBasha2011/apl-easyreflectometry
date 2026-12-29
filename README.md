@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة easyreflectometry للغة APL
 
 مكتبة easyreflectometry للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `easyreflectometry`.
